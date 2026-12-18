@@ -1,6 +1,6 @@
 # Caixa Eletrônico em Python
 
-[O projeto e de uma caixa eletrônico.]
+O projeto e de uma caixa eletrônico.
 
 ## Funcionalidades
 
@@ -17,4 +17,8 @@
 
 ## O que aprendi
 
-- [Aprendir que algum simples erro não deica o programa roda e aprender como as coisas funcionam por dentro do programa.]
+- Como o programa não quebra quando alguém digita letra no lugar de número com o recurso "except ValueError".
+- Como guardar as operações em uma lista e mostrar com um laço.
+- Como separar a conta em funções.
+- Como usar Git e GitHub.
+- Como ler as mensagens de erro para achar o problema.
