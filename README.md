@@ -1,6 +1,6 @@
 # Caixa Eletrônico em Python
 
-O projeto e de uma caixa eletrônico.
+Simulador de caixa eletrônico em Python, executado no terminal. Permite ver o saldo, depositar, sacar e consultar o extrato.
 
 ## Funcionalidades
 
