@@ -5,6 +5,13 @@ def ler_valor(mensagem):
         except ValueError:
             print("Digite somente números")
 
+def depositar(saldo, valor):
+    return saldo + valor
+
+
+def sacar(saldo, valor):
+    return saldo - valor
+
 saldo = 100
 extrato = []
 while True:
@@ -17,14 +24,13 @@ while True:
 
     opcao = input("Escolha uma opcao: ").strip()
     if opcao == "1":
-        print(extrato)
         print("Seu saldo é:", saldo)
 
     elif opcao == "2":
         try:
             deposito = int(input("Insira o valor do deposito: "))
             if deposito > 0:
-                saldo = saldo + deposito
+                saldo = depositar(saldo, deposito)
                 extrato.append(f"Deposito: {deposito}")
                 print("Seu saldo é:", saldo)
             else:
@@ -38,9 +44,9 @@ while True:
             if saque <= 0:
                 print("Valor invalido!")
             elif saque > saldo:
-                print("Valor invalido!")
+                print("Saldo insuficiente!")
             else:
-                saldo = saldo - saque
+                saldo = sacar(saldo, saque)
                 extrato.append(f"Saque: {saque}")
                 print("Seu saldo é:", saldo)
         except ValueError:
